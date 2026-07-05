@@ -1,0 +1,24 @@
+{
+  "name": "camera-tracker",
+  "version": "0.2.0",
+  "description": "Track used-camera listings across marketplaces from the command line",
+  "type": "module",
+  "bin": {
+    "camera-tracker": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "cameras",
+    "cli",
+    "marketplace",
+    "price-tracking"
+  ],
+  "author": "mindfull-demo",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
